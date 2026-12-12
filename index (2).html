@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>這五年，我到底在幹嘛？｜Yui's Life Update 2022–2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'sans-serif'],
+            round: ['"Zen Maru Gothic"', '"Noto Sans TC"', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FFFDF9',
+            roseSoft: '#FADADD',
+            roseDeep: '#E58C9E',
+            peachSoft: '#FFE5D4',
+            peachDeep: '#E69A73',
+            lavenderSoft: '#E8DFF5',
+            lavenderDeep: '#9B82C4',
+            mintSoft: '#D8F3DC',
+            mintDeep: '#52997A',
+            lemonSoft: '#FFF3C4',
+            lemonDeep: '#D9B13B',
+            ink: '#463F44',
+            inkMuted: '#786E74'
+          },
+          boxShadow: {
+            'zine': '0 10px 28px -6px rgba(165, 140, 150, 0.16)',
+            'pill': '0 4px 12px rgba(165, 140, 150, 0.2)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFDF9;
+      color: #463F44;
+      -webkit-tap-highlight-color: transparent;
+      scroll-behavior: smooth;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0.95); opacity: 0; }
+      75% { transform: scale(1.02); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-pop {
+      animation: popIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .animate-float {
+      animation: floatSlow 3.5s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-roseSoft selection:text-ink pb-16">
+
+  <!-- 頂部固定導覽列與閱讀進度條 -->
+  <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-roseSoft/60">
+    <div class="w-full h-1.5 bg-roseSoft/30">
+      <div id="progressBar" class="h-full bg-gradient-to-r from-roseDeep via-lavenderDeep to-mintDeep transition-all duration-150" style="width: 0%"></div>
+    </div>
+
+    <div class="max-w-lg mx-auto px-4 pt-3 pb-2.5">
+      <div class="flex items-center justify-between mb-2.5">
+        <div>
+          <span class="text-[11px] font-bold tracking-wider uppercase px-2.5 py-0.5 rounded-full bg-roseSoft text-ink">2022 — 2026</span>
+          <h1 class="font-round font-black text-base text-ink mt-0.5">好久不見，我 31 歲了 ✨</h1>
+        </div>
+        <span class="text-[11px] font-round font-bold px-3 py-1 rounded-full bg-lemonSoft/80 text-ink border border-lemonDeep/30">
+          💻 照片請看 Yui 電腦！
+        </span>
+      </div>
+
+      <!-- 章節快速跳轉膠囊列 -->
+      <nav class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+        <a href="#ch1" class="shrink-0 text-xs font-round font-bold px-3.5 py-1.5 rounded-full bg-roseSoft/70 text-ink hover:bg-roseSoft transition">2021-22 谷底返鄉</a>
+        <a href="#ch2" class="shrink-0 text-xs font-round font-bold px-3.5 py-1.5 rounded-full bg-peachSoft/80 text-ink hover:bg-peachSoft transition">2023-24 雙貓與遠行</a>
+        <a href="#ch3" class="shrink-0 text-xs font-round font-bold px-3.5 py-1.5 rounded-full bg-lavenderSoft/80 text-ink hover:bg-lavenderSoft transition">2024-25 雙棲告別王品</a>
+        <a href="#ch4" class="shrink-0 text-xs font-round font-bold px-3.5 py-1.5 rounded-full bg-mintSoft/80 text-ink hover:bg-mintSoft transition">2026 準國小老師</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 主內容區 -->
+  <main class="max-w-lg mx-auto px-4 pt-6 space-y-10">
+
+    <!-- ========================================== -->
+    <!-- 開場封面卡＋主題轉職插畫徽章 -->
+    <!-- ========================================== -->
+    <section class="relative overflow-hidden rounded-[28px] bg-gradient-to-br from-roseSoft/70 via-cream to-lavenderSoft/60 border border-white p-6 shadow-zine text-center space-y-4">
+      <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/90 text-xs font-round font-bold text-inkMuted shadow-sm">
+        <span>📖</span>
+        <span>Yui's 5-Year Life Update Zine</span>
+      </div>
+
+      <!-- 客製插畫 1：31歲職涯變身徽章（餐廳圍裙 ➔ 黑板與書本） -->
+      <div class="flex justify-center py-1 animate-float">
+        <svg class="w-64 h-32" viewBox="0 0 280 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- 背景柔光圓圈 -->
+          <circle cx="85" cy="72" r="46" fill="#FADADD" fill-opacity="0.75"/>
+          <circle cx="195" cy="72" r="46" fill="#D8F3DC" fill-opacity="0.85"/>
+          
+          <!-- 左側：餐飲主管圍裙與領結 -->
+          <rect x="62" y="46" width="46" height="52" rx="10" fill="#FFFFFF" stroke="#E58C9E" stroke-width="3"/>
+          <path d="M72 46V35C72 31 98 31 98 35V46" stroke="#E58C9E" stroke-width="3" stroke-linecap="round"/>
+          <rect x="73" y="68" width="24" height="16" rx="4" fill="#FFE5D4" stroke="#E58C9E" stroke-width="2"/>
+          <circle cx="85" cy="56" r="3" fill="#E58C9E"/>
+          <text x="85" y="115" text-anchor="middle" fill="#786E74" font-size="11" font-weight="700" font-family="Noto Sans TC">26歲 王品襄理</text>
+
+          <!-- 中間：魔法變身箭頭與星星 -->
+          <path d="M126 72H154M154 72L146 64M154 72L146 80" stroke="#9B82C4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M140 44L142.5 50L148.5 52.5L142.5 55L140 61L137.5 55L131.5 52.5L137.5 50L140 44Z" fill="#D9B13B"/>
+
+          <!-- 右側：國小黑板、書本與粉筆 -->
+          <rect x="167" y="42" width="56" height="40" rx="8" fill="#52997A" stroke="#463F44" stroke-width="2.5"/>
+          <rect x="172" y="47" width="46" height="30" rx="4" fill="#63B08E"/>
+          <path d="M179 58H203M179 66H195" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- 小書本 -->
+          <path d="M174 86C182 83 190 85 195 89C200 85 208 83 216 86V98C208 95 200 97 195 101C190 97 182 95 174 98V86Z" fill="#FFF3C4" stroke="#463F44" stroke-width="2" stroke-linejoin="round"/>
+          <text x="195" y="115" text-anchor="middle" fill="#463F44" font-size="11" font-weight="700" font-family="Noto Sans TC">31歲 準國小老師</text>
+        </svg>
+      </div>
+
+      <h2 class="font-round font-black text-2xl sm:text-3xl text-ink leading-snug">
+        這五年，<br>我到底在幹嘛？
+      </h2>
+      <p class="text-sm text-inkMuted leading-relaxed max-w-xs mx-auto">
+        從王品主管、車禍住院、回臺東養貓同居，到 30 歲離職重返校園的荒謬精彩實錄。這份小誌給你們邊滑邊按，真實照片看我電腦大螢幕！
+      </p>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 第一章：2021-22 谷底返鄉 -->
+    <!-- ========================================== -->
+    <section id="ch1" class="scroll-mt-28 space-y-5">
+      <div class="flex items-center gap-2.5 px-1">
+        <span class="w-8 h-8 rounded-2xl bg-roseSoft flex items-center justify-center font-round font-black text-sm text-ink shadow-sm">01</span>
+        <div>
+          <p class="text-[11px] font-bold text-roseDeep tracking-wider">2021 年底 — 2022 年底</p>
+          <h3 class="font-round font-black text-lg text-ink">剛升官就摔進谷底的急轉彎</h3>
+        </div>
+      </div>
+
+      <!-- 卡片 1-1：2022 到底有多衰 ＋ 客製插畫 -->
+      <article class="rounded-[26px] bg-white border border-roseSoft p-5 shadow-zine space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1 rounded-full bg-roseSoft/70 text-xs font-round font-bold text-ink">26–27 歲</span>
+          <span class="px-3 py-1 rounded-full bg-cream text-xs font-medium text-inkMuted border border-roseSoft">王品襄理 ➔ 史詩級逆風年</span>
+        </div>
+
+        <h4 class="font-round font-bold text-lg text-ink">2022：到底可以有多衰？</h4>
+        <p class="text-sm text-inkMuted leading-relaxed">
+          2021 年底剛考上王品襄理，隔年初調到夏慕尼忠孝東路店，結果迎來連環重擊：
+        </p>
+
+        <!-- 客製插畫 2：襄理名牌、點滴瓶與往臺東路牌 -->
+        <div class="rounded-2xl bg-cream border border-roseSoft/70 p-3 flex justify-center">
+          <svg class="w-full max-w-[290px] h-28" viewBox="0 0 300 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- 左：襄理名牌 -->
+            <rect x="20" y="28" width="68" height="44" rx="8" fill="#FFFFFF" stroke="#E58C9E" stroke-width="2.5"/>
+            <rect x="20" y="28" width="68" height="13" rx="6" fill="#FADADD"/>
+            <circle cx="36" cy="54" r="7" fill="#FFE5D4"/>
+            <path d="M50 50H76M50 58H68" stroke="#786E74" stroke-width="2.5" stroke-linecap="round"/>
+            <text x="54" y="90" text-anchor="middle" fill="#786E74" font-size="10" font-weight="700">襄理升遷</text>
+
+            <!-- 中：點滴與OK繃 -->
+            <rect x="128" y="22" width="32" height="44" rx="10" fill="#E8DFF5" stroke="#9B82C4" stroke-width="2.5"/>
+            <path d="M144 14V22M144 66V78" stroke="#9B82C4" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M137 44H151M144 37V51" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+            <text x="144" y="90" text-anchor="middle" fill="#786E74" font-size="10" font-weight="700">車禍＋住院</text>
+
+            <!-- 右：往臺東路牌 -->
+            <rect x="234" y="18" width="6" height="62" rx="3" fill="#E69A73"/>
+            <path d="M202 26H268L278 38L268 50H202V26Z" fill="#D8F3DC" stroke="#52997A" stroke-width="2.5" stroke-linejoin="round"/>
+            <text x="236" y="42" text-anchor="middle" fill="#463F44" font-size="11" font-weight="900" font-family="Noto Sans TC">臺東 ➔</text>
+            <text x="238" y="90" text-anchor="middle" fill="#52997A" font-size="10" font-weight="700">決定返鄉！</text>
+          </svg>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5 text-xs">
+          <div class="p-3 rounded-2xl bg-cream border border-roseSoft/60">
+            <div class="font-round font-bold text-ink mb-0.5">🛵 農曆過年</div>
+            <div class="text-inkMuted">發生車禍驚魂</div>
+          </div>
+          <div class="p-3 rounded-2xl bg-cream border border-roseSoft/60">
+            <div class="font-round font-bold text-ink mb-0.5">😷 疫情大缺工</div>
+            <div class="text-inkMuted">2外場＋4內場硬撐營業</div>
+          </div>
+          <div class="p-3 rounded-2xl bg-cream border border-roseSoft/60">
+            <div class="font-round font-bold text-ink mb-0.5">🏥 確診又住院</div>
+            <div class="text-inkMuted">過度操勞身體直接抗議</div>
+          </div>
+          <div class="p-3 rounded-2xl bg-cream border border-roseSoft/60">
+            <div class="font-round font-bold text-ink mb-0.5">💸 經濟困頓</div>
+            <div class="text-inkMuted">開始認真思考人生意義</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 卡片 1-2：返鄉決定 ＋ 互動猜謎按鈕 -->
+      <article class="rounded-[26px] bg-gradient-to-b from-white to-roseSoft/30 border border-roseDeep/40 p-5 shadow-zine space-y-4">
+        <div class="flex items-center justify-between">
+          <span class="px-3 py-1 rounded-full bg-roseSoft text-xs font-round font-bold text-ink">2022 年底｜關鍵轉折</span>
+          <span class="text-xs font-round font-bold text-roseDeep">🎯 朋友互動題</span>
+        </div>
+
+        <h4 class="font-round font-bold text-lg text-ink">「不幹了，我要回臺東！」</h4>
+        <p class="text-sm text-inkMuted leading-relaxed">
+          和家人深聊後，我毅然決定回臺東（還因此跟朋友大吵一架）。原本想幫媽媽的補習班立案，卻因資金不足作罷⋯⋯
+        </p>
+
+        <!-- 互動猜謎區塊 -->
+        <div class="rounded-2xl bg-white p-4 border-2 border-dashed border-roseDeep/60 space-y-3">
+          <p class="font-round font-bold text-sm text-ink">
+            🙋‍♀️ 猜猜看，我回臺東後過了多久才「真的」離開王品？
+          </p>
+          <div class="grid grid-cols-1 gap-2">
+            <button onclick="answerQuiz1('a')" class="quiz1-btn text-left px-4 py-2.5 rounded-xl bg-cream hover:bg-roseSoft/40 border border-roseSoft text-xs font-round font-bold text-ink transition active:scale-[0.98]">
+              A. 半年內就閃人，根本沒繼續做
+            </button>
+            <button onclick="answerQuiz1('b')" class="quiz1-btn text-left px-4 py-2.5 rounded-xl bg-cream hover:bg-roseSoft/40 border border-roseSoft text-xs font-round font-bold text-ink transition active:scale-[0.98]">
+              B. 撐了 1 年左右就順利轉行
+            </button>
+            <button onclick="answerQuiz1('c')" class="quiz1-btn text-left px-4 py-2.5 rounded-xl bg-cream hover:bg-roseSoft/40 border border-roseSoft text-xs font-round font-bold text-ink transition active:scale-[0.98]">
+              C. 整整又待了 2 年半，到 30 歲才走！
+            </button>
+          </div>
+
+          <!-- 猜謎揭曉結果 -->
+          <div id="quiz1Result" class="hidden animate-pop rounded-xl bg-lemonSoft/70 p-3.5 text-xs leading-relaxed text-ink space-y-1.5 border border-lemonDeep/40">
+            <div id="quiz1Headline" class="font-round font-black text-sm"></div>
+            <p>
+              正解是 <strong>C（整整 2 年半）</strong>！原本只想轉調品田牧場當一般值班，結果因為連連要接臺東店店長，我又被抓去當<strong>「沒有正式頭銜的副店長代理人」</strong>，一路撐到 2025 年 7 月滿 30 歲才正式告別王品 😂
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 第二章：2023-24 雙貓與遠行 -->
+    <!-- ========================================== -->
+    <section id="ch2" class="scroll-mt-28 space-y-5">
+      <div class="flex items-center gap-2.5 px-1">
+        <span class="w-8 h-8 rounded-2xl bg-peachSoft flex items-center justify-center font-round font-black text-sm text-ink shadow-sm">02</span>
+        <div>
+          <p class="text-[11px] font-bold text-peachDeep tracking-wider">2023 年 — 2024 年</p>
+          <h3 class="font-round font-black text-lg text-ink">雙貓團圓、出櫃同居與四國遠行</h3>
+        </div>
+      </div>
+
+      <article class="rounded-[26px] bg-white border border-peachSoft p-5 shadow-zine space-y-4">
+        <p class="text-sm text-inkMuted leading-relaxed">
+          回到臺東後，生活拼圖一塊塊湊齊了。點擊下方按鈕切換這兩年的三大生活重心 👇
+        </p>
+
+        <!-- 三大主題切換按鈕列 -->
+        <div class="grid grid-cols-3 gap-1.5 p-1.5 rounded-2xl bg-cream border border-peachSoft">
+          <button onclick="switchLifeTab('pets')" id="tab-pets" class="life-tab py-2 px-1.5 rounded-xl font-round font-bold text-[11px] sm:text-xs bg-peachSoft text-ink shadow-sm transition">
+            🏡 家人與雙貓
+          </button>
+          <button onclick="switchLifeTab('love')" id="tab-love" class="life-tab py-2 px-1.5 rounded-xl font-round font-bold text-[11px] sm:text-xs text-inkMuted hover:text-ink transition">
+            🌈 公開與同居
+          </button>
+          <button onclick="switchLifeTab('travel')" id="tab-travel" class="life-tab py-2 px-1.5 rounded-xl font-round font-bold text-[11px] sm:text-xs text-inkMuted hover:text-ink transition">
+            ✈️ 四國暴走
+          </button>
+        </div>
+
+        <!-- 分頁 1：家人與雙貓日常（附巴特＆摩卡專屬插畫） -->
+        <div id="panel-pets" class="life-panel space-y-3 animate-pop">
+          <!-- 客製插畫 3：巴特＆摩卡雙貓同框插畫 -->
+          <div class="rounded-2xl bg-gradient-to-b from-peachSoft/35 to-cream border border-peachSoft/80 p-3 flex justify-center">
+            <svg class="w-full max-w-[280px] h-32" viewBox="0 0 280 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- 中間愛心 -->
+              <path d="M140 34C140 34 132 25 125 31C119 36 124 45 140 55C156 45 161 36 155 31C148 25 140 34 140 34Z" fill="#E58C9E"/>
+              
+              <!-- 左邊貓咪：巴特（橘白系） -->
+              <path d="M62 56L54 34L75 45C81 43 89 43 95 45L116 34L108 56C114 64 116 76 110 86C104 95 66 95 60 86C54 76 56 64 62 56Z" fill="#FFE5D4" stroke="#463F44" stroke-width="2.5" stroke-linejoin="round"/>
+              <!-- 巴特耳朵內側 -->
+              <path d="M63 50L59 39L70 45" fill="#E69A73"/>
+              <path d="M107 50L111 39L100 45" fill="#E69A73"/>
+              <!-- 巴特五官 -->
+              <circle cx="74" cy="66" r="3" fill="#463F44"/>
+              <circle cx="96" cy="66" r="3" fill="#463F44"/>
+              <path d="M82 72L85 75L88 72" stroke="#E58C9E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M48 67H60M49 74H60M110 67H122M110 74H121" stroke="#786E74" stroke-width="1.8" stroke-linecap="round"/>
+              <rect x="61" y="99" width="48" height="20" rx="10" fill="#FFE5D4" stroke="#E69A73" stroke-width="1.5"/>
+              <text x="85" y="113" text-anchor="middle" fill="#463F44" font-size="11" font-weight="900" font-family="Noto Sans TC">巴特 🐾</text>
+
+              <!-- 右邊貓咪：摩卡（深棕奶茶系） -->
+              <path d="M172 56L164 34L185 45C191 43 199 43 205 45L226 34L218 56C224 64 226 76 220 86C214 95 176 95 170 86C164 76 166 64 172 56Z" fill="#D7B89C" stroke="#463F44" stroke-width="2.5" stroke-linejoin="round"/>
+              <!-- 摩卡耳朵內側 -->
+              <path d="M173 50L169 39L180 45" fill="#FADADD"/>
+              <path d="M217 50L221 39L210 45" fill="#FADADD"/>
+              <!-- 摩卡五官 -->
+              <circle cx="184" cy="66" r="3" fill="#463F44"/>
+              <circle cx="206" cy="66" r="3" fill="#463F44"/>
+              <path d="M192 72L195 75L198 72" stroke="#FADADD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M158 67H170M159 74H170M220 67H232M220 74H231" stroke="#786E74" stroke-width="1.8" stroke-linecap="round"/>
+              <rect x="171" y="99" width="48" height="20" rx="10" fill="#E8DFF5" stroke="#9B82C4" stroke-width="1.5"/>
+              <text x="195" y="113" text-anchor="middle" fill="#463F44" font-size="11" font-weight="900" font-family="Noto Sans TC">摩卡 🐾</text>
+            </svg>
+          </div>
+
+          <h4 class="font-round font-bold text-base text-ink">我的家人終於大集合了！</h4>
+          <p class="text-xs text-inkMuted leading-relaxed">
+            回到家人身邊有了更多相伴時間，2023 下半年也把兩隻貓咪「巴特」與「摩卡」接回臺東團圓，正式開啟一家人與雙貓的熱鬧生活。
+          </p>
+
+          <!-- 可展開抽屜：兩隻主子的驚魂記 -->
+          <div class="pt-1">
+            <button onclick="toggleCatDrawer()" id="catBtn" class="w-full py-2.5 px-4 rounded-2xl bg-peachSoft/60 hover:bg-peachSoft text-xs font-round font-bold text-ink flex items-center justify-between transition active:scale-[0.99]">
+              <span>🐾 偷看兩隻主子的驚魂記（點此展開）</span>
+              <span id="catArrow" class="transition-transform duration-200">▼</span>
+            </button>
+
+            <div id="catDrawer" class="hidden animate-pop mt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <div class="p-3.5 rounded-2xl bg-cream border border-peachDeep/40 space-y-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-round font-black text-xs text-ink">🏥 2023｜小兒子巴特</span>
+                  <span class="text-[10px] px-2 py-0.5 rounded-full bg-roseSoft font-bold">生病住院</span>
+                </div>
+                <p class="text-[11px] text-inkMuted leading-relaxed">
+                  剛回臺東沒多久就生病住院，每天跑醫院探病、擔心到不行，好險最後順利康復出院！
+                </p>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-cream border border-lavenderDeep/40 space-y-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-round font-black text-xs text-ink">🩹 2024.08｜換摩卡出事</span>
+                  <span class="text-[10px] px-2 py-0.5 rounded-full bg-lavenderSoft font-bold">意外驚魂</span>
+                </div>
+                <p class="text-[11px] text-inkMuted leading-relaxed">
+                  繼去年巴特住院後，隔年八月換摩卡出意外嚇壞全家，兩位主子輪流考驗我的心臟強度。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 分頁 2：公開關係與同居 -->
+        <div id="panel-love" class="life-panel hidden space-y-3 animate-pop">
+          <div class="rounded-2xl bg-gradient-to-r from-roseSoft/40 via-lemonSoft/40 to-mintSoft/40 p-4 border border-roseSoft/60 flex items-center gap-3">
+            <div class="text-3xl">🏠💕</div>
+            <div>
+              <div class="font-round font-black text-sm text-ink">2023 下半年 ➔ 2024 共同生活</div>
+              <div class="text-xs text-inkMuted">向家人公開關係，在家一起迎接 2024 跨年</div>
+            </div>
+          </div>
+          <h4 class="font-round font-bold text-base text-ink">一起工作、一起生活、一起吵架</h4>
+          <p class="text-xs text-inkMuted leading-relaxed">
+            正式向家人出櫃後，<strong>連連</strong>住進家裡開始同居生活。白天在店裡一起上班、每天為公司的事情吵吵鬧鬧，休假時再一起出遊充電，是最真實也最有默契的伴侶日常。
+          </p>
+        </div>
+
+        <!-- 分頁 3：泰越日韓四國暴走 -->
+        <div id="panel-travel" class="life-panel hidden space-y-3 animate-pop">
+          <!-- 客製插畫 4：護照與小飛機 -->
+          <div class="rounded-2xl bg-cream border border-lavenderSoft p-3 flex items-center justify-center gap-4">
+            <svg class="w-16 h-16 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="14" y="10" width="36" height="44" rx="6" fill="#E8DFF5" stroke="#9B82C4" stroke-width="2.5"/>
+              <circle cx="32" cy="28" r="9" stroke="#9B82C4" stroke-width="2"/>
+              <path d="M23 28H41M32 19C34.5 22 34.5 34 32 37M32 19C29.5 22 29.5 34 32 37" stroke="#9B82C4" stroke-width="1.5"/>
+              <path d="M24 44H40" stroke="#9B82C4" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <div class="text-xs text-inkMuted leading-relaxed">
+              <strong class="text-ink font-round text-sm block mb-0.5">再忙也要硬擠假期出去玩！</strong>
+              點擊下方國旗查看各地旅遊關鍵字（照片看電腦相簿更精彩）：
+            </div>
+          </div>
+
+          <div class="grid grid-cols-4 gap-1.5">
+            <button onclick="selectCountry('th')" id="c-th" class="country-btn py-2 rounded-xl bg-lemonSoft font-round font-bold text-xs text-ink shadow-sm transition">🇹🇭 泰國</button>
+            <button onclick="selectCountry('vn')" id="c-vn" class="country-btn py-2 rounded-xl bg-cream font-round font-bold text-xs text-inkMuted hover:text-ink transition">🇻🇳 越南</button>
+            <button onclick="selectCountry('jp')" id="c-jp" class="country-btn py-2 rounded-xl bg-cream font-round font-bold text-xs text-inkMuted hover:text-ink transition">🇯🇵 日本</button>
+            <button onclick="selectCountry('kr')" id="c-kr" class="country-btn py-2 rounded-xl bg-cream font-round font-bold text-xs text-inkMuted hover:text-ink transition">🇰🇷 韓國</button>
+          </div>
+
+          <div id="countryNote" class="p-3.5 rounded-2xl bg-lemonSoft/40 border border-lemonDeep/30 text-xs text-ink leading-relaxed">
+            🇹🇭 <strong>泰國之旅：</strong> 熱情陽光、美食按摩與滿滿度假感，暫時逃離餐飲業高壓現場的最佳解藥！
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 第三章：2024-25 雙棲告別王品 -->
+    <!-- ========================================== -->
+    <section id="ch3" class="scroll-mt-28 space-y-5">
+      <div class="flex items-center gap-2.5 px-1">
+        <span class="w-8 h-8 rounded-2xl bg-lavenderSoft flex items-center justify-center font-round font-black text-sm text-ink shadow-sm">03</span>
+        <div>
+          <p class="text-[11px] font-bold text-lavenderDeep tracking-wider">2024 年 — 2025 年 7 月</p>
+          <h3 class="font-round font-black text-lg text-ink">29 歲重返校園，30 歲正式告別</h3>
+        </div>
+      </div>
+
+      <!-- 卡片 3-1：考上研究所 ＋ 機車雙棲插畫 ＋ 展開地獄時間表 -->
+      <article class="rounded-[26px] bg-white border border-lavenderSoft p-5 shadow-zine space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1 rounded-full bg-lavenderSoft text-xs font-round font-bold text-ink">29 歲｜2024.09</span>
+          <span class="px-3 py-1 rounded-full bg-cream text-xs font-medium text-lavenderDeep border border-lavenderSoft">國立臺東大學 教育研究所</span>
+        </div>
+
+        <h4 class="font-round font-bold text-lg text-ink">白天上班、抽空上學的瘋狂日常</h4>
+        <p class="text-sm text-inkMuted leading-relaxed">
+          2024 年 3 月考上東大教育所，9 月開學後直接開啟「市區門市 ⇄ 知本校區」機車折返跑模式，同時還要準備隔年教程考試跟培訓接班人！
+        </p>
+
+        <!-- 客製插畫 5：騎機車往返門市與臺東大學校園 -->
+        <div class="rounded-2xl bg-cream border border-lavenderSoft/80 p-3 flex justify-center">
+          <svg class="w-full max-w-[300px] h-28" viewBox="0 0 300 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- 地面虛線 -->
+            <path d="M25 88H275" stroke="#9B82C4" stroke-width="2" stroke-dasharray="5 5"/>
+            
+            <!-- 左：市區門市 -->
+            <rect x="24" y="42" width="54" height="46" rx="6" fill="#FFE5D4" stroke="#E69A73" stroke-width="2"/>
+            <path d="M20 42L51 26L82 42H20Z" fill="#FADADD" stroke="#E58C9E" stroke-width="2" stroke-linejoin="round"/>
+            <text x="51" y="68" text-anchor="middle" fill="#463F44" font-size="10" font-weight="900" font-family="Noto Sans TC">市區上班</text>
+
+            <!-- 中：可愛小機車與安全帽 -->
+            <circle cx="134" cy="80" r="8" fill="#463F44"/>
+            <circle cx="166" cy="80" r="8" fill="#463F44"/>
+            <path d="M134 80L142 62H158L166 80" stroke="#9B82C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="150" cy="48" r="9" fill="#FFF3C4" stroke="#463F44" stroke-width="2"/>
+            <path d="M112 64H124M108 72H120" stroke="#E58C9E" stroke-width="2" stroke-linecap="round"/>
+
+            <!-- 右：臺東大學教育研究所 -->
+            <rect x="214" y="34" width="64" height="54" rx="8" fill="#E8DFF5" stroke="#9B82C4" stroke-width="2"/>
+            <rect x="224" y="44" width="44" height="20" rx="4" fill="#FFFFFF"/>
+            <text x="246" y="57" text-anchor="middle" fill="#9B82C4" font-size="9" font-weight="900" font-family="Noto Sans TC">臺東大學</text>
+            <text x="246" y="78" text-anchor="middle" fill="#463F44" font-size="10" font-weight="900" font-family="Noto Sans TC">教育研究所</text>
+          </svg>
+        </div>
+
+        <!-- 展開 2024 下半年地獄時間表按鈕 -->
+        <button onclick="toggleSchedule()" id="scheduleBtn" class="w-full py-2.5 px-4 rounded-2xl bg-lavenderSoft/60 hover:bg-lavenderSoft text-xs font-round font-bold text-ink flex items-center justify-between transition active:scale-[0.99]">
+          <span>⏰ 展開 2024 下半年地獄時間表</span>
+          <span id="scheduleArrow" class="transition-transform duration-200">▼</span>
+        </button>
+
+        <div id="scheduleBox" class="hidden animate-pop rounded-2xl bg-cream border border-lavenderDeep/30 p-4 space-y-2.5 text-xs">
+          <div class="flex items-start gap-2.5">
+            <span class="px-2 py-0.5 rounded-md bg-peachSoft font-round font-bold shrink-0">上午</span>
+            <span class="text-ink">進門市上班、處理店務與培訓接班新人</span>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="px-2 py-0.5 rounded-md bg-lavenderSoft font-round font-bold shrink-0">下午</span>
+            <span class="text-ink">脫下制服騎車衝到東大上研究所課程</span>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="px-2 py-0.5 rounded-md bg-roseSoft font-round font-bold shrink-0">晚上</span>
+            <span class="text-ink">下課再騎回市區繼續上班＋讀教育學程考題</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 卡片 3-2：計畫永遠趕不上變化 & 30歲真的離職了 -->
+      <article class="rounded-[26px] bg-gradient-to-br from-white to-lavenderSoft/40 border border-lavenderSoft p-5 shadow-zine space-y-3.5">
+        <div class="flex items-center justify-between">
+          <span class="px-3 py-1 rounded-full bg-lavenderSoft text-xs font-round font-bold text-ink">30 歲｜2025 年 7 月</span>
+          <span class="text-xs font-round font-bold text-lavenderDeep">🎫 正式畢業</span>
+        </div>
+        <h4 class="font-round font-bold text-lg text-ink">計畫永遠趕不上變化，我真的離職了！</h4>
+        <p class="text-sm text-inkMuted leading-relaxed">
+          2025 年初原本努力培訓自己的接班人，沒想到<strong>連連先調任三重店</strong>，我們結束同居、再次展開遠距離；我也轉成計時人員。
+        </p>
+        <div class="p-4 rounded-2xl bg-white border-2 border-dashed border-lavenderDeep/50 text-xs text-ink leading-relaxed flex items-center gap-3">
+          <div class="text-2xl shrink-0">🎊</div>
+          <div>
+            <strong class="font-round text-sm block mb-0.5">2025.07 正式告別王品集團！</strong>
+            結束多年的餐飲管理職涯，開始接個別家教，全心投入教育新人生。
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 第四章：2026 準國小老師 -->
+    <!-- ========================================== -->
+    <section id="ch4" class="scroll-mt-28 space-y-5">
+      <div class="flex items-center gap-2.5 px-1">
+        <span class="w-8 h-8 rounded-2xl bg-mintSoft flex items-center justify-center font-round font-black text-sm text-ink shadow-sm">04</span>
+        <div>
+          <p class="text-[11px] font-bold text-mintDeep tracking-wider">2025 年底 — 2026 年現在</p>
+          <h3 class="font-round font-black text-lg text-ink">準國小老師與瘋狂校園生活</h3>
+        </div>
+      </div>
+
+      <!-- 卡片 4-1：考上教程、進班教學 ＋ 國小教室黑板插畫 ＋ 三階段地獄課表對比 -->
+      <article class="rounded-[26px] bg-white border border-mintSoft p-5 shadow-zine space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1 rounded-full bg-mintSoft text-xs font-round font-bold text-ink">研究生 × 師資生 × 國小老師</span>
+        </div>
+
+        <h4 class="font-round font-bold text-lg text-ink">如願考上國小教程，真的進班教書了！</h4>
+        <p class="text-sm text-inkMuted leading-relaxed">
+          考上國小教育學程後，這一年累積了永齡希望小學、個別家教（連一年級注音都教過！）、研究助理與國小代課經驗。2026 下半年更進入<strong>臺東大學附小</strong>教五年級社會、四年級自然，還進六年級展開為期兩週的集中入班教學！
+        </p>
+
+        <!-- 客製插畫 6：國小教室黑板、數學社會塗鴉與教案本 -->
+        <div class="rounded-2xl bg-cream border border-mintSoft p-3 flex justify-center">
+          <svg class="w-full max-w-[290px] h-28" viewBox="0 0 290 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- 黑板框 -->
+            <rect x="35" y="16" width="160" height="82" rx="10" fill="#E69A73"/>
+            <rect x="42" y="23" width="146" height="68" rx="6" fill="#52997A"/>
+            <!-- 黑板板書塗鴉 -->
+            <text x="54" y="44" fill="#FFF3C4" font-size="11" font-weight="900" font-family="Noto Sans TC">五年級社會 🌏</text>
+            <text x="54" y="62" fill="#FFFFFF" font-size="10" font-weight="700" font-family="Noto Sans TC">四年級自然 🌱</text>
+            <path d="M54 74H125" stroke="#FADADD" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- 星星裝飾 -->
+            <path d="M166 36L168 41L173 43L168 45L166 50L164 45L159 43L164 41L166 36Z" fill="#FFF3C4"/>
+
+            <!-- 右側：教案筆記本與蘋果 -->
+            <rect x="210" y="34" width="46" height="58" rx="6" fill="#FFF3C4" stroke="#463F44" stroke-width="2"/>
+            <path d="M218 48H248M218 58H244M218 68H238" stroke="#786E74" stroke-width="2" stroke-linecap="round"/>
+            <text x="233" y="84" text-anchor="middle" fill="#463F44" font-size="9" font-weight="900" font-family="Noto Sans TC">教案集</text>
+          </svg>
+        </div>
+
+        <!-- 互動按鈕：三階段地獄課表視覺化對比 -->
+        <div class="pt-1">
+          <button onclick="toggleTimetable()" id="ttBtn" class="w-full py-3 px-4 rounded-2xl bg-mintSoft/70 hover:bg-mintSoft text-xs font-round font-bold text-ink flex items-center justify-between transition active:scale-[0.99]">
+            <span>📅 偷看我的三階段地獄課表對比</span>
+            <span id="ttArrow" class="transition-transform duration-200">▼</span>
+          </button>
+
+          <div id="ttDrawer" class="hidden animate-pop mt-3 rounded-2xl bg-cream border border-mintDeep/30 p-3.5 space-y-3">
+            <!-- 三階段切換 Tab -->
+            <div class="grid grid-cols-3 gap-1.5 bg-white p-1 rounded-xl border border-mintSoft">
+              <button onclick="switchSemester('s2024')" id="sem-s2024" class="sem-tab py-1.5 px-1 rounded-lg font-round font-bold text-[10px] sm:text-[11px] bg-mintSoft text-ink transition">
+                2024 下｜狂奔期
+              </button>
+              <button onclick="switchSemester('s2025')" id="sem-s2025" class="sem-tab py-1.5 px-1 rounded-lg font-round font-bold text-[10px] sm:text-[11px] text-inkMuted hover:text-ink transition">
+                2025 下｜雙棲期
+              </button>
+              <button onclick="switchSemester('s2026')" id="sem-s2026" class="sem-tab py-1.5 px-1 rounded-lg font-round font-bold text-[10px] sm:text-[11px] text-inkMuted hover:text-ink transition">
+                2026｜實戰期
+              </button>
+            </div>
+
+            <!-- 視覺化色塊週課表容器 -->
+            <div id="semesterContent" class="space-y-2 text-xs">
+              <!-- 預設載入 2024 下 -->
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 卡片 4-2：交到一群朋友 ＋ A 男事件彩蛋按鈕 -->
+      <article class="rounded-[26px] bg-gradient-to-b from-white to-mintSoft/35 border border-mintDeep/30 p-5 shadow-zine space-y-4">
+        <div class="flex items-center justify-between">
+          <span class="px-3 py-1 rounded-full bg-mintSoft text-xs font-round font-bold text-ink">2026｜青春重啟</span>
+          <span class="text-xs font-round font-bold text-mintDeep">🤫 現場彩蛋</span>
+        </div>
+
+        <h4 class="font-round font-bold text-lg text-ink">交到一群朋友，過著超瘋狂的校園生活</h4>
+        <p class="text-sm text-inkMuted leading-relaxed">
+          重返校園最意外的收穫，是交到一群一起熬夜趕論文、畫繪本、聽質性訪談逐字稿、互相支援試教的戰友（當然也經歷了朋友圈大吵架的戲劇化時刻🤣）。
+        </p>
+
+        <!-- 秘密彩蛋解鎖按鈕 -->
+        <div class="pt-1">
+          <button onclick="unlockSecret()" id="secretBtn" class="w-full py-3 px-4 rounded-2xl bg-ink text-white font-round font-bold text-xs shadow-pill hover:bg-ink/90 active:scale-[0.98] transition flex items-center justify-center gap-2">
+            <span>🔒 2026 朋友圈大事紀：A 男事件（點擊解鎖）</span>
+          </button>
+
+          <div id="secretBox" class="hidden animate-pop mt-3 rounded-2xl bg-roseSoft/50 border border-roseDeep/50 p-4 text-center space-y-1.5">
+            <div class="text-base font-round font-black text-ink">🤫 現場限定八卦！</div>
+            <p class="text-xs text-ink leading-relaxed">
+              請直接轉頭逼問 Yui 本人還原現場<br>
+              <span class="text-inkMuted">（附帶朋友圈大吵架始末，保證比八點檔還精彩 🍵）</span>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 結尾卡與電腦看照片提示 -->
+      <footer class="rounded-[28px] bg-gradient-to-r from-mintSoft/60 via-lemonSoft/50 to-roseSoft/60 border border-white p-6 shadow-zine text-center space-y-3">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-white/90 text-xs font-round font-bold text-ink shadow-sm">
+          31 歲的現在｜To Be Continued
+        </span>
+        <h4 class="font-round font-black text-xl text-ink">
+          忙著論文、教檢與未來的教育實習
+        </h4>
+        <p class="text-sm text-inkMuted leading-relaxed">
+          現在的碩士論文，也結合了自己「非教育背景轉職進教育界」的親身經歷。謝謝你們聽我快速更新這五年！
+        </p>
+
+        <div class="p-3.5 rounded-2xl bg-white/90 border border-roseSoft text-xs font-round font-bold text-ink shadow-sm">
+          📸 現場想看各階段真實照片？快叫 Yui 轉開電腦相簿給你看！
+        </div>
+
+        <div class="pt-1">
+          <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="px-5 py-2 rounded-full bg-white/80 text-xs font-round font-bold text-inkMuted hover:text-ink transition active:scale-95">
+            ↑ 回到最上面
+          </button>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <script>
+    // ==========================================
+    // 1. 第一章互動猜謎：多久才真的離開王品？
+    // ==========================================
+    function answerQuiz1(choice) {
+      const resultBox = document.getElementById('quiz1Result');
+      const headline = document.getElementById('quiz1Headline');
+      const buttons = document.querySelectorAll('.quiz1-btn');
+
+      buttons.forEach(btn => {
+        btn.classList.remove('bg-roseSoft', 'border-roseDeep');
+      });
+
+      if (choice === 'c') {
+        headline.textContent = '🎉 答對了！你們太了解我了吧！';
+        buttons[2].classList.add('bg-roseSoft', 'border-roseDeep');
+      } else if (choice === 'a') {
+        headline.textContent = '😂 太天真了！哪有這麼容易脫身～';
+        buttons[0].classList.add('bg-roseSoft/50');
+        buttons[2].classList.add('bg-roseSoft', 'border-roseDeep');
+      } else {
+        headline.textContent = '🤣 不止一年，我比想像中更能撐！';
+        buttons[1].classList.add('bg-roseSoft/50');
+        buttons[2].classList.add('bg-roseSoft', 'border-roseDeep');
+      }
+
+      resultBox.classList.remove('hidden');
+    }
+
+    // ==========================================
+    // 2. 第二章分頁切換（雙貓 / 出櫃同居 / 四國旅遊）
+    // ==========================================
+    function switchLifeTab(tabName) {
+      const tabs = ['pets', 'love', 'travel'];
+      tabs.forEach(t => {
+        const btn = document.getElementById(`tab-${t}`);
+        const panel = document.getElementById(`panel-${t}`);
+        if (t === tabName) {
+          btn.classList.add('bg-peachSoft', 'text-ink', 'shadow-sm');
+          btn.classList.remove('text-inkMuted');
+          panel.classList.remove('hidden');
+        } else {
+          btn.classList.remove('bg-peachSoft', 'text-ink', 'shadow-sm');
+          btn.classList.add('text-inkMuted');
+          panel.classList.add('hidden');
+        }
+      });
+    }
+
+    // 展開雙貓驚魂記抽屜
+    function toggleCatDrawer() {
+      const drawer = document.getElementById('catDrawer');
+      const arrow = document.getElementById('catArrow');
+      const isHidden = drawer.classList.contains('hidden');
+      drawer.classList.toggle('hidden', !isHidden);
+      arrow.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+    }
+
+    // 四國旅遊小卡切換
+    const countryData = {
+      th: {
+        bg: 'bg-lemonSoft/50 border-lemonDeep/40',
+        text: '🇹🇭 <strong>泰國之旅：</strong> 熱情陽光、美食按摩與滿滿度假感，暫時逃離餐飲業高壓現場的最佳解藥！'
+      },
+      vn: {
+        bg: 'bg-mintSoft/50 border-mintDeep/40',
+        text: '🇻🇳 <strong>越南之旅：</strong> 每天喝不完的越式咖啡與超豐富街頭美食，能量瞬間充飽！'
+      },
+      jp: {
+        bg: 'bg-roseSoft/50 border-roseDeep/40',
+        text: '🇯🇵 <strong>日本之旅：</strong> 走到鐵腿也要逛街吃美食，每次去都覺得還想再去一百次！'
+      },
+      kr: {
+        bg: 'bg-lavenderSoft/50 border-lavenderDeep/40',
+        text: '🇰🇷 <strong>韓國之旅：</strong> 咖啡廳踩點、買到手軟，快把電腦相簿打開看戰利品跟美照！'
+      }
+    };
+
+    function selectCountry(code) {
+      const note = document.getElementById('countryNote');
+      const btns = document.querySelectorAll('.country-btn');
+      btns.forEach(b => {
+        b.classList.remove('bg-lemonSoft', 'bg-mintSoft', 'bg-roseSoft', 'bg-lavenderSoft', 'text-ink', 'shadow-sm');
+        b.classList.add('bg-cream', 'text-inkMuted');
+      });
+
+      const activeBtn = document.getElementById(`c-${code}`);
+      activeBtn.classList.remove('bg-cream', 'text-inkMuted');
+      activeBtn.classList.add('text-ink', 'shadow-sm');
+      if (code === 'th') activeBtn.classList.add('bg-lemonSoft');
+      if (code === 'vn') activeBtn.classList.add('bg-mintSoft');
+      if (code === 'jp') activeBtn.classList.add('bg-roseSoft');
+      if (code === 'kr') activeBtn.classList.add('bg-lavenderSoft');
+
+      note.className = `p-3.5 rounded-2xl border text-xs text-ink leading-relaxed animate-pop ${countryData[code].bg}`;
+      note.innerHTML = countryData[code].text;
+    }
+
+    // ==========================================
+    // 3. 第三章：展開 2024 下半年地獄時間表
+    // ==========================================
+    function toggleSchedule() {
+      const box = document.getElementById('scheduleBox');
+      const arrow = document.getElementById('scheduleArrow');
+      const isHidden = box.classList.contains('hidden');
+      box.classList.toggle('hidden', !isHidden);
+      arrow.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+    }
+
+    // ==========================================
+    // 4. 第四章：三階段視覺化地獄課表對比 & A男彩蛋
+    // ==========================================
+    const semesterSchedules = {
+      s2024: {
+        title: '2024 下｜半工半讀狂奔期（碩一上）',
+        summary: '機車里程數暴增期：門市店務與研究所學分雙線硬扛',
+        blocks: [
+          { time: '早', label: '品田門市早班／店務營運與新人培訓', color: 'bg-peachSoft text-ink' },
+          { time: '午', label: '騎車狂飆進臺東大學修習教育研究所學分', color: 'bg-lavenderSoft text-ink' },
+          { time: '晚', label: '回市區繼續上班 ＋ 準備教育學程甄試', color: 'bg-roseSoft text-ink' },
+          { time: '假', label: '支援假日餐飲尖峰時段 ＋ 趕報告', color: 'bg-lemonSoft text-ink' }
+        ]
+      },
+      s2025: {
+        title: '2025 下｜碩二＋教程＋家教多棲期',
+        summary: '7 月正式離職王品後，身分瞬間分裂成老師、研究生與師資生',
+        blocks: [
+          { time: '早', label: '永齡希望小學（教小二國語）＋ 國小代課', color: 'bg-mintSoft text-ink' },
+          { time: '午', label: '碩二研究所課程 ＋ 國小師資培育教育學程', color: 'bg-lavenderSoft text-ink' },
+          { time: '晚', label: '個別家教（教小一注音符號）＋ 畫繪本比賽作業', color: 'bg-lemonSoft text-ink' },
+          { time: '假', label: '國中語文補救教學研究助理（逐字稿地獄）', color: 'bg-peachSoft text-ink' }
+        ]
+      },
+      s2026: {
+        title: '2026｜附小實際教學＋代課＋論文衝刺期',
+        summary: '真正站上高年級講台，同時進行質性訪談與論文寫作',
+        blocks: [
+          { time: '早', label: '臺東大學附小教學（五年級社會／四年級自然）＋ 六年級兩週集中入班', color: 'bg-mintSoft text-ink' },
+          { time: '午', label: '國小代課 ＋ 教育學程高年級組實務課程', color: 'bg-lemonSoft text-ink' },
+          { time: '晚', label: '備課寫教案、做教具 ＋ 質性研究編碼與碩士論文', color: 'bg-lavenderSoft text-ink' },
+          { time: '假', label: '準備教檢、申請教育實習學校 ＋ 校園戰友聚會', color: 'bg-roseSoft text-ink' }
+        ]
+      }
+    };
+
+    function toggleTimetable() {
+      const drawer = document.getElementById('ttDrawer');
+      const arrow = document.getElementById('ttArrow');
+      const isHidden = drawer.classList.contains('hidden');
+      drawer.classList.toggle('hidden', !isHidden);
+      arrow.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+    }
+
+    function switchSemester(semKey) {
+      const keys = ['s2024', 's2025', 's2026'];
+      keys.forEach(k => {
+        const btn = document.getElementById(`sem-${k}`);
+        if (k === semKey) {
+          btn.classList.add('bg-mintSoft', 'text-ink');
+          btn.classList.remove('text-inkMuted');
+        } else {
+          btn.classList.remove('bg-mintSoft', 'text-ink');
+          btn.classList.add('text-inkMuted');
+        }
+      });
+
+      const data = semesterSchedules[semKey];
+      const container = document.getElementById('semesterContent');
+      container.innerHTML = `
+        <div class="animate-pop space-y-2 pt-1">
+          <div class="font-round font-black text-xs text-ink">${data.title}</div>
+          <div class="text-[11px] text-inkMuted mb-2">${data.summary}</div>
+          <div class="space-y-1.5">
+            ${data.blocks.map(b => `
+              <div class="flex items-center gap-2 p-2 rounded-xl bg-white border border-gray-100">
+                <span class="w-6 h-6 rounded-lg ${b.color} font-round font-black text-[11px] flex items-center justify-center shrink-0">${b.time}</span>
+                <span class="text-[11px] font-medium text-ink leading-snug">${b.label}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // 解鎖 A 男事件彩蛋
+    function unlockSecret() {
+      const box = document.getElementById('secretBox');
+      const btn = document.getElementById('secretBtn');
+      box.classList.remove('hidden');
+      btn.innerHTML = '<span>🔓 已解鎖（快轉頭問 Yui！）</span>';
+      btn.classList.replace('bg-ink', 'bg-roseDeep');
+    }
+
+    // 頂部閱讀進度條更新
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const percent = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+      document.getElementById('progressBar').style.width = `${percent}%`;
+    });
+
+    // 初始化預設課表分頁
+    window.addEventListener('DOMContentLoaded', () => {
+      switchSemester('s2024');
+    });
+  </script>
+</body>
+</html>
